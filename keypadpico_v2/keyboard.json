@@ -1,0 +1,63 @@
+{
+    "manufacturer": "toyzlab",
+    "keyboard_name": "keypadpico_v2",
+    "maintainer": "toyzlab",
+    "bootloader": "rp2040",
+    "diode_direction": "COL2ROW",
+    "features": {
+        "bootmagic": true,
+        "command": false,
+        "console": false,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true,
+        "encoder": true,
+        "rgblight": true
+    },
+    "matrix_pins": {
+        "cols": ["GP21", "GP20", "GP19", "NO_PIN"],
+        "rows": ["GP16", "GP17"]
+    },
+    "encoder": {
+        "rotary": [
+            { "pin_a": "GP15", "pin_b": "GP14", "resolution": 2 }
+        ]
+    },
+    "rgblight": {
+        "led_count": 1,
+        "hue_steps": 8,
+        "saturation_steps": 8,
+        "brightness_steps": 8,
+        "animations": {
+            "breathing": true,
+            "rainbow_mood": true,
+            "rainbow_swirl": true,
+            "static_gradient": true,
+            "alternating": true
+        }
+    },
+    "ws2812": {
+        "driver": "vendor",
+        "pin": "GP13"
+    },
+    "processor": "RP2040",
+    "url": "",
+    "usb": {
+        "device_version": "0.0.2",
+        "pid": "0x0602",
+        "vid": "0xF055"
+    },
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                {"matrix": [0, 0], "x": 0, "y": 0},
+                {"matrix": [0, 1], "x": 1, "y": 0},
+                {"matrix": [0, 2], "x": 2, "y": 0},
+                {"matrix": [0, 3], "x": 3, "y": 0},
+                {"matrix": [1, 0], "x": 0, "y": 1},
+                {"matrix": [1, 1], "x": 1, "y": 1},
+                {"matrix": [1, 2], "x": 2, "y": 1}
+            ]
+        }
+    }
+}
